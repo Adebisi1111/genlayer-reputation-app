@@ -1,0 +1,23 @@
+AGENT REPUTATION LEDGER — LINKS
+
+APP URL
+https://adebisi1111.github.io/genlayer-reputation-app/
+
+GITHUB REPOSITORY
+https://github.com/Adebisi1111/genlayer-reputation-app
+
+CONTRACT ADDRESS
+0xC9DF9d35861696D963862Ee463bF432a5C028c8D
+
+GENLAYER EXPLORER
+https://explorer-studio-dev.genlayer.com/address/0xC9DF9d35861696D963862Ee463bF432a5C028c8D
+
+SOURCE FILE IN REPO
+https://github.com/Adebisi1111/genlayer-reputation-app/blob/main/contracts/agent_reputation_ledger.py
+
+NETWORK
+GenLayer Studio Devnet, chain 61997
+RPC: https://studio-dev.genlayer.com/api
+
+COMMIT WITH DEPLOYED SOURCE
+c74916a
